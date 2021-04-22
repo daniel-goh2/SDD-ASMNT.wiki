@@ -1,4 +1,4 @@
-Welcome to Binoid :)
+Welcome to Pebguin :)
 
 If you are a new user, please refer to the instructions below to use the program:
 
