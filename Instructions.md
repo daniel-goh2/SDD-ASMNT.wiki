@@ -1,5 +1,3 @@
-Welcome to Pebguin :)
-
 If you are a new user, please refer to the instructions below to use the program:
 
 This is a game much like sudoku, although it works a little differently and with binary numbers instead.
