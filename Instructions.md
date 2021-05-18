@@ -15,4 +15,5 @@ e.g: 1001 or 0110
 
 If a row or column has 3 of the same numbers already, then the rest of that row or column must be filled in with 3 of the other number
 
+If you are stuck and are unable to solve, there are various functions that the program has to offer in aid of solving the puzzle. Simply click the buttons to solve certain aspects. (CAUTION, SOLVE REPEAT, SOLVE ONCE, COMPLETE, AND SOLVE-TRIOS ARE STILL CURRENTLY BEING WORKED ON)
 Enjoy!
